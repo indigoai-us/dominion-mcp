@@ -16,9 +16,9 @@ import type {
   ListDomainsResponse,
   ManagedDomain,
   RenewDomainResponse,
-} from "./types";
-import { DomainError } from "./types";
-import { ConfigManager } from "./config";
+} from "./types.js";
+import { DomainError } from "./types.js";
+import { ConfigManager } from "./config.js";
 
 // ─── Client ──────────────────────────────────────────────────────────────────
 

@@ -3,8 +3,8 @@
  * Created on first tool call, reused across all tools for the session.
  */
 
-import { DominionClient } from "./dominion-client";
-import { DomainError } from "./types";
+import { DominionClient } from "./dominion-client.js";
+import { DomainError } from "./types.js";
 
 let _client: DominionClient | null = null;
 let _initError: string | null = null;

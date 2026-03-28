@@ -1,7 +1,7 @@
 import { z } from "zod";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-import { getClient } from "../lib/client-singleton";
-import { DomainError } from "../lib/types";
+import { getClient } from "../lib/client-singleton.js";
+import { DomainError } from "../lib/types.js";
 
 export function registerDomainList(server: McpServer): void {
   server.tool(

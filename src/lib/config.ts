@@ -6,7 +6,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 import { homedir } from "node:os";
-import type { DominionConfig } from "./types";
+import type { DominionConfig } from "./types.js";
 
 const DOMINION_DIR = join(homedir(), ".dominion");
 
